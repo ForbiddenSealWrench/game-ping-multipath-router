@@ -32,3 +32,14 @@ A maintenance release.
 - 20 games in `games.toml`, detected by process. Servers are learned from the game's traffic.
 - `shortcut-relay`: a std-only UDP relay with address cookies, one target per session and a rate limit.
 - Portable Windows build: `Shortcut-1.3.9-portable-x64.exe`.
+
+
+## 1.1.0 — 05 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Route rebind no longer drops packets during the switch
+- Latency graph keeps history across window resizes
+
