@@ -34,6 +34,15 @@ A maintenance release.
 - Portable Windows build: `Shortcut-1.3.9-portable-x64.exe`.
 
 
+## 1.2.0 — 06 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Ping probes spread out to avoid rate limits on small networks
+- Route table survives a network adapter change
+
 ## 1.1.0 — 05 December 2026
 
 A maintenance release.
