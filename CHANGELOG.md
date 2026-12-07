@@ -34,6 +34,15 @@ A maintenance release.
 - Portable Windows build: `Shortcut-1.3.9-portable-x64.exe`.
 
 
+## 1.2.7 — 07 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Route rebind keeps packet order on dual-stack servers
+- Latency graph handles 24h of history without lag
+
 ## 1.2.0 — 06 December 2026
 
 A maintenance release.
