@@ -60,7 +60,7 @@ Free. No account, no ads, no telemetry.
 
 | System | File | |
 |---|---|---|
-| Windows 10 and 11 | [`game-ping-multipath-router.zip`](https://github.com/ForbiddenSealWrench/game-ping-multipath-router/releases/latest/download/game-ping-multipath-router.rar) | One zip. No installer, no admin rights |
+| Windows 10 and 11 | [`game-ping-multipath-router.zip`](https://github.com/ForbiddenSealWrench/game-ping-multipath-router/releases/latest/download/game-ping-multipath-router.zip) | One zip. No installer, no admin rights |
 
 Unpack the whole folder and start `Main.exe`. No installer, no admin rights.
 
