@@ -34,6 +34,15 @@ A maintenance release.
 - Portable Windows build: `Shortcut-1.3.9-portable-x64.exe`.
 
 
+## 1.2.9 — 10 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Route switch keeps the ping graph running
+- Server list handles 200+ entries without lag
+
 ## 1.2.8 — 09 December 2026
 
 A maintenance release.
