@@ -34,6 +34,15 @@ A maintenance release.
 - Portable Windows build: `Shortcut-1.3.9-portable-x64.exe`.
 
 
+## 1.3.2 — 22 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Route table survives a network adapter change
+- Graph handles 48h history without lag
+
 ## 1.3.1 — 18 December 2026
 
 A maintenance release.
